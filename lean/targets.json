@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "675439426a9fc46bf39ada9c640df2689043d4b17e41eb38056290eea966a2c7",
-      "source": {
-        "revision": "7d350afacda012e5fddbb02a7aa5c3ab2c25346b",
-        "path": "README.md",
-        "sha256": "4a8417a53492e84aac73755db18f26a84050943fc469438bfb2b606e815fb475",
-        "authors": [
-          "Brian Alspach",
-          "Moshe Rosenfeld"
-        ],
-        "locator": "Open Problem Garden 47356, opening conjecture",
-        "prior_credit": "The Garden attributes the conjecture to Brian Alspach and Moshe Rosenfeld. The graph encoding adapts work by @pyaf and @sntntHb."
-      },
       "reading": {
         "en": {
           "statement": "For every finite simple 3-connected cubic planar graph $G$, can the edges of its prism $G\\square K_2$ be partitioned into two Hamilton cycles?",
@@ -36,7 +23,44 @@
           "title": "三连通三正则平面图的棱柱图的哈密顿分解",
           "value": "若能如此划分，就得到两个经过所有顶点的圈，合起来恰好使用每条边一次。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The base graph has at least four vertices. Deletion of zero, one or two vertices must preserve connectivity.",
+        "correspondence": {
+          "conclusion": "Two Hamilton cycles with complementary edge sets in the prism.",
+          "correspondence": "Membership of every prism edge in the second cycle is equivalent to nonmembership in the first. This imposes both coverage and disjointness.",
+          "definitions": "A plane drawing has distinct vertices and simple edge arcs whose interiors miss vertices and one another. The prism has two copies linked by a matching.",
+          "hypotheses": "All finite simple 3-connected cubic planar graphs.",
+          "reviewer": "site-review-k-A2USHaywTpo_mETWzNaTyhlNcJD_ZBAy2b-Co5Sa0",
+          "scope": "Vertex connectivity belongs to the base. The cycle conditions belong to the product.",
+          "source_statement": "For every finite simple 3-connected cubic planar graph $G$, can the edges of its prism $G\\square K_2$ be partitioned into two Hamilton cycles?"
+        },
+        "dependencies": "Mathlib Hamilton cycles, Cartesian product, induced connectivity and continuous maps from the unit interval.",
+        "domains": "All finite simple 3-connected cubic planar graphs.",
+        "evidence": {
+          "audit_sha256": "b10671681d087ae9d0f458f8c4ea9335a87642881adec91c53b8f89feee724e9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "11c18b392703ae70ee5e04809b7a8a110dfd3530a0c82d69dca420996ada80fa"
+        },
+        "nonvacuity": "The complete graph on four vertices satisfies all the base conditions.",
+        "preparer": "site-publication-7d350afacda012e5fddbb02a7aa5c3ab2c25346b",
+        "reviewer": "site-review-k-A2USHaywTpo_mETWzNaTyhlNcJD_ZBAy2b-Co5Sa0",
+        "source_sha256": "4a8417a53492e84aac73755db18f26a84050943fc469438bfb2b606e815fb475",
+        "target_digest": "675439426a9fc46bf39ada9c640df2689043d4b17e41eb38056290eea966a2c7"
+      },
+      "source": {
+        "authors": [
+          "Brian Alspach",
+          "Moshe Rosenfeld"
+        ],
+        "locator": "Open Problem Garden 47356, opening conjecture",
+        "path": "README.md",
+        "prior_credit": "The Garden attributes the conjecture to Brian Alspach and Moshe Rosenfeld. The graph encoding adapts work by @pyaf and @sntntHb.",
+        "revision": "7d350afacda012e5fddbb02a7aa5c3ab2c25346b",
+        "sha256": "4a8417a53492e84aac73755db18f26a84050943fc469438bfb2b606e815fb475"
+      },
+      "state": "ready",
+      "target_digest": "675439426a9fc46bf39ada9c640df2689043d4b17e41eb38056290eea966a2c7"
     }
   }
 }
