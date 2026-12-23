@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-051311-5E7F-HamiltonDecompositionOfCubicPolyhedralPrisms",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "675439426a9fc46bf39ada9c640df2689043d4b17e41eb38056290eea966a2c7",
+      "source": {
+        "revision": "7d350afacda012e5fddbb02a7aa5c3ab2c25346b",
+        "path": "README.md",
+        "sha256": "4a8417a53492e84aac73755db18f26a84050943fc469438bfb2b606e815fb475",
+        "authors": [
+          "Brian Alspach",
+          "Moshe Rosenfeld"
+        ],
+        "locator": "Open Problem Garden 47356, opening conjecture",
+        "prior_credit": "The Garden attributes the conjecture to Brian Alspach and Moshe Rosenfeld. The graph encoding adapts work by @pyaf and @sntntHb."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite simple 3-connected cubic planar graph $G$, can the edges of its prism $G\\square K_2$ be partitioned into two Hamilton cycles?",
+          "title": "Hamilton decomposition of prisms over 3-connected cubic planar graphs",
+          "value": "A partition would give two spanning cycles that together use every edge exactly once."
+        },
+        "zh": {
+          "statement": "设 $G$ 是有限简单的三连通三正则平面图。能否将棱柱图 $G\\square K_2$ 的全部边划分为两个哈密顿圈？",
+          "title": "三连通三正则平面图的棱柱图的哈密顿分解",
+          "value": "若能如此划分，就得到两个经过所有顶点的圈，合起来恰好使用每条边一次。"
+        }
+      }
+    }
+  }
 }
