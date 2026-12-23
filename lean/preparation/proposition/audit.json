@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "prism",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "The Cartesian product uses the top simple graph on the two-element type, hence the base edges occur separately in two layers and each corresponding pair is joined by one vertical edge. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "connected",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "The vertex cardinal bound and induced connectivity after deletion of each finite set of size at most two give the usual three-vertex-connectivity condition exactly. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "cubic",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "The universal degree equation holds for every base vertex. The prism consequently has degree four at each vertex since exactly one vertical edge is added to the three base edges. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "planar",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "Distinct vertex points and injective continuous edge arcs encode a drawing. Arc endpoints are exactly their unordered graph endpoints. All arc interiors avoid every vertex point and all other edge interiors. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "cycle",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "A closed walk carrying the Mathlib Hamiltonian cycle predicate is a cycle visiting the full prism vertex set, and uses exactly two incident edges per vertex. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "two",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "The second enumerated closed walk has the same spanning Hamiltonian condition and is in the very same Cartesian product graph. The two edge lists are required to be complementary. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "edges",
+      "conclusion": "Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced.",
+      "definitions": "For every actual edge of the prism, membership in the second cycle is equivalent to nonmembership in the first. Each edge of either walk is necessarily an edge of the prism, so this is both coverage and disjointness. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "11c18b392703ae70ee5e04809b7a8a110dfd3530a0c82d69dca420996ada80fa",
+  "repository": "lean4human/L4H-20261223-051311-5E7F-HamiltonDecompositionOfCubicPolyhedralPrisms",
+  "reviewer_operation": "site-review-k-A2USHaywTpo_mETWzNaTyhlNcJD_ZBAy2b-Co5Sa0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies. The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors. Distinct vertex points and injective continuous edge arcs encode a drawing. Arc endpoints are exactly their unordered graph endpoints. All arc interiors avoid every vertex point and all other edge interiors. Existence of two Hamiltonian cycles whose edge sets partition every edge of the prism, with both coverage and disjointness enforced. The cited Kaiser et al manuscript section 3 identifies the unrestricted planar conjecture and credits only the additional bipartite case to the earlier decomposition theorem. The Fleischner et al introduction independently confirms this scope. The Garden opening conjecture and Alspach and Rosenfeld 1986 have matching scope. The 2015 Rosenfeld and Xiang wording in item i conflicts with its item ii and with the cited original theorem restricted to bipartite planar bases. The exact submitted Lean file compiled successfully in Lean 4.35.0 at trust level zero with warnings treated as errors.",
+  "source_digest": "4a8417a53492e84aac73755db18f26a84050943fc469438bfb2b606e815fb475",
+  "target_id": "proposition"
+}
